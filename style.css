@@ -1,0 +1,201 @@
+/* 1. Universal Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Fixed */
+}
+
+/* 2. Variables */
+:root {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --primary-color: #3b82f6; /* Added button color */
+}
+
+/* 3. Body Styling */
+body {
+    background-color: var(--bg-color);
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text-color);
+}
+
+/* 4. Default styles kadhun takne */
+a {
+    text-decoration: none;
+    color: inherit; /* Added this to make links white instead of blue */
+}
+
+ul {
+    list-style: none; /* Fixed: Removes the bullet points */
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    alighn-items: center;
+    padding: 20px 50px;
+}
+.nav-links{
+    display: flex;
+    gap: 30px;
+
+}
+.btn-signin{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 20px 50px;
+    border-radius: 5px;
+    transform: 0.3s ease;
+
+}
+.btn-signin:hover{
+    background-color: darkblue;
+
+}
+.hero-section{
+    margin-top: 100px;
+    text-align: center;
+}
+.hero-section h1{
+    font-size: clamp(2.5rem, 5vw, 4rem);    
+    margin-bottom: 20px;
+}
+.hero-section p{
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: gray;
+}
+.hero-section .btn-signin{
+    padding: 15px 40px;
+    font-size: 1.2rem;
+}
+.hero-buttons{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.btn-primary{
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.btn-primary:hover{
+    background-color: darkblue;
+}
+.btn-secondary{
+    background-color: transparent;
+    color: var(--text-color);
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    border: 2px solid var(--text-color);
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+.btn-secondary:hover{
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+
+.courses-section{
+    margin: 100px 50px;
+    text-align: center;
+    padding: 80px 20px;
+}
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 2fr));
+    gap: 30px;
+}
+
+.course-card{
+    background-color: #1e1e1e;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+.course-card:hover{
+    transform: translateY(-10px);
+}
+.course-card h3{
+    margin-bottom: 10px;
+}
+.course-card p{
+    color: gray;
+}
+.course-card .btn-primary{
+    margin-top: 20px;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: gray;
+    text-align: center;
+    padding: 20px;
+    margin-top: 100px;
+}
+.footer p{
+    color: gray;
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+.card-image {
+    width: 100%;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    
+    /* Mi ithe ek navin ani 100% working link dili ahe */
+    background-image: url('https://picsum.photos/600/300');
+    
+    background-size: cover;
+    background-position: center;
+}
+@media (max-width:786px)
+{
+    .nav{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .nav-links{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+    .hero-buttons{
+        
+        flex-direction: column;
+        width: 100%;
+        padding: 0 20px;
+
+    }
+}
+@media (max-width: 500px)
+{
+    .hero-section h1{
+        font-size: 2rem;
+    }
+    .hero-section p{
+        font-size: 1rem;
+    }
+}
+.right-side{
+    justify-content: center;
+    gap: 20px;
+
+}
+.Left-side ul{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+}
